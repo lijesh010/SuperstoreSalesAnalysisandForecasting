@@ -12,6 +12,7 @@ Identify high and low-performing product categories and regions
 Analyze customer purchase patterns and profitability trends
 Study time-based fluctuations in sales performance
 Generate future sales predictions using historical patterns
+
  Core Features
  
 Data cleaning and transformation of raw sales dataset
@@ -20,6 +21,7 @@ KPI tracking for Sales, Profit, Orders, and Growth
 Region-wise and category-wise performance comparison
 Time-series based forecasting for future sales estimation
 Interactive dashboard creation for business reporting
+
  Key Insights
  
 A small number of product categories contribute most of the revenue
@@ -28,7 +30,7 @@ Discounts significantly impact overall profit margins
 Sales show clear seasonal and monthly variation patterns
 Some sub-categories generate high revenue but low profit
 
-🛠 Tools & Technologies Used
+ Tools & Technologies Used
 
 Power BI • Excel • DAX • Data Cleaning • Data Visualization • Forecasting Techniques
 
@@ -38,6 +40,6 @@ This project enables a clear understanding of business performance and helps in 
 
 ## Dashboards
 ![page-01](https://github.com/yadavgeetesh337/Retail_Sales_Insights/assets/131745794/af69e5aa-65bd-43c6-983f-8a7eb23500b9)
-![page-02](https://github.com/yadavgeetesh337/Retail_Sales _Insights/assets/131745794/36ce41a5-fb68-4bf0-a90a-be5dadbe2523)
+![page-02](https://github.com/yadavgeetesh337/Retail_Sales_Insights/assets/131745794/36ce41a5-fb68-4bf0-a90a-be5dadbe2523)
 
 
